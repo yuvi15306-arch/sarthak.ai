@@ -1,0 +1,4 @@
+supplier_gstin,supplier_name,invoice_number,invoice_date,invoice_value,igst,cgst,sgst
+29AABCR4819K1Z3,Razorpay Software Pvt Ltd,RZP/26-27/11842,2026-11-05,29500.00,4500.00,0.00,0.00
+27AAACB0446L1Z8,BlueDart Express Ltd,BD/2026-27/4418,2026-11-08,14160.00,0.00,1080.00,1080.00
+27AABCA6612P1Z4,Apex Industrial Supplies,AIS/26-27/704,2026-11-11,47200.00,0.00,3600.00,3600.00
